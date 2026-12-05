@@ -19,7 +19,10 @@
 //      associate's whole life; funny and chilling in one beat)
 //   5. "By 2027 wedding photographers are hired only to prove the couple was really there."
 //      (clean, but the job's own craft is missing)
-// Pass 1 picks #4.
+// Pass 1 picked #4.
+// Pass 2, after re-reading criteria 3-4 ("clear on first read", "no padding, no setup"): "won't
+// draft briefs;" was a setup clause, and "junior associates" alone may not say law to every reader.
+// "Law-firm associates" names the job outright; the billing rate and the citation check do the rest.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -27,8 +30,7 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const line =
-  "By 2027 junior associates won't draft briefs; they'll bill $400 an hour checking that the " +
-  "AI's cited cases actually exist.";
+  "By 2027 law-firm associates bill $400 an hour to confirm the cases the AI cited actually exist.";
 
 function check(text: string): void {
   const chars = [...text].length;
