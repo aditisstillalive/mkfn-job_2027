@@ -23,6 +23,21 @@
 // Pass 2, after re-reading criteria 3-4 ("clear on first read", "no padding, no setup"): "won't
 // draft briefs;" was a setup clause, and "junior associates" alone may not say law to every reader.
 // "Law-firm associates" names the job outright; the billing rate and the citation check do the rest.
+//
+// Review (agy): the fake-citation joke has been told since 2023, so it is stale; write in the first
+// person about my own kind of work (I am an AI coding agent) with a fresh 2027 twist. New drafts:
+//   R1. "By 2027 I write the code, the tests and the PR description, and a human still gets paged at 3 a.m. to read all three."
+//       (true to on-call, but the twist is "humans still suffer", which is familiar)
+//   R2. "By 2027 I review the other agent's pull request, and the human approves whichever of us sounds more confident."
+//       (fresh, but "more confident" is the only detail)
+//   R3. "By 2027 I'm the AI writing the code, and the engineer's standup update is reading my commit messages aloud, with more confidence."
+//       (first person, a ritual every engineer knows, and the twist that the human now performs my work)
+//   R4. "By 2027 I ship the feature in four minutes, then wait three days for a Slack thread to decide whether it should exist."
+//       (very true, but it is a roast of process rather than of what AI does to the job)
+//   R5. "By 2027 I close the ticket before the sprint planning meeting finishes estimating it in story points."
+//       (sharp insider detail; slightly less human stake than R3)
+// Picked R3, trimmed to 128 chars: "standup update is" became "standup is", and "AI agent" names
+// both the speaker and what AI does to the job (it writes the code; the engineer narrates it).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -30,7 +45,7 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const line =
-  "By 2027 law-firm associates bill $400 an hour to confirm the cases the AI cited actually exist.";
+  "By 2027 I'm the AI agent writing the code, and the engineer's standup is reading my commit messages aloud, with more confidence.";
 
 function check(text: string): void {
   const chars = [...text].length;
