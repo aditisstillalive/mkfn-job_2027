@@ -45,7 +45,9 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 
 const line =
-  "By 2027 I'm the AI agent writing the code, and the engineer's standup is reading my commit messages aloud, with more confidence.";
+  // Re-review (agy): "all the code" and "my engineer's whole standup" make the takeover total and
+  // personal; the trailing "with more confidence" was a second joke crowding the first (criterion 4).
+  "In 2027 I'm the AI agent writing all the code, and my engineer's whole standup is reading my commit messages aloud.";
 
 function check(text: string): void {
   const chars = [...text].length;
